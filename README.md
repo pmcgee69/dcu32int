@@ -1,12 +1,15 @@
 # DCU32INT, carried on
 
+**Alexei Hmelnov's** program (http://hmelnov.icc.ru/DCU/). His site no longer
+answers and his GitHub repository (`hmelnov/dcu32int`) is empty, so it can't be forked; this
+repository carries it on. It is **not the original**, and not an official version of anything.
+
+Archive.org - November 2019
+https://web.archive.org/web/20191124010218/https://hmelnov.icc.ru/DCU/
+
 **DCU32INT** reads Delphi's compiled units (`.dcu`) and writes back their interface as near-Pascal:
 types, routines, fields, properties, constants with their values, default parameters, generics,
 and more than the interface shows (private members, `class var`s, virtual-table slots).
-
-It is **Alexei Hmelnov's** program (http://hmelnov.icc.ru/DCU/), not ours. His site no longer
-answers and his GitHub repository (`hmelnov/dcu32int`) is empty, so it can't be forked; this
-repository carries it on. It is **not the original**, and not an official version of anything.
 
 ## What's here
 
